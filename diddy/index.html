@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diddy Clicker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-gray-900 to-purple-900 min-h-screen flex items-center justify-center">
+    <div id="game-container" class="bg-gray-800 p-6 rounded-xl shadow-2xl max-w-md w-full">
+        <h1 class="text-3xl font-bold text-white text-center mb-4">Diddy Clicker</h1>
+        <img id="diddy" src="diddy.jpg" alt="Diddy" class="w-48 h-48 mx-auto rounded-full cursor-pointer hover:scale-105 transition-transform duration-200">
+        <div id="stats" class="text-white text-lg mb-4">
+            <p>Diddy Level: <span id="diddyLevel" class="font-semibold">1</span></p>
+            <p>Lotion: <span id="lotion" class="font-semibold">0</span></p>
+            <p>Baby Oil: <span id="babyOil" class="font-semibold">0.00</span></p>
+            <p>Baby Oil/s: <span id="babyOilPerSecond" class="font-semibold">0.00</span></p>
+        </div>
+        <div id="upgrades" class="space-y-2">
+            <button onclick="buyUpgrade(1)" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition-colors">Party Supplies (10 lotion, +0.1 BO/s)</button>
+            <button onclick="buyUpgrade(2)" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition-colors">VIP Lounge (50 lotion, +0.5 BO/s)</button>
+            <button onclick="buyUpgrade(3)" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition-colors">Luxury Spa (100 lotion, +1.0 BO/s)</button>
+            <button onclick="buyUpgrade(4)" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition-colors">Diddy's Mansion (200 lotion, +2.0 BO/s)</button>
+        </div>
+        <button id="quit" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 rounded-lg mt-4 transition-colors">Quit</button>
+        <div id="achievements" class="mt-4"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

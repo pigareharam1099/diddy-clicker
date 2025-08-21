@@ -1,0 +1,13 @@
+/* Custom styles to complement Tailwind */
+#diddy:active {
+    transform: scale(0.95);
+}
+
+#game-container {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
